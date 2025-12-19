@@ -1,0 +1,13 @@
+*.class
+.mtj.tmp/
+*.jar
+*.war
+*.ear
+hs_err_pid*
+/target/
+client_secrets.json
+.idea
+*.iml
+.settings/
+.project
+.classpath
